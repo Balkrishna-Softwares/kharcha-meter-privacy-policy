@@ -255,7 +255,7 @@
         <details class="faq-item" open>
           <summary>Is my data secure in Kharcha Meter?</summary>
           <div class="faq-content">
-            <p>Yes. <b>Kharcha Meter</b> is built on local-only database architecture. All your transaction records remain stored securely in the app database on your physical device. There is no cloud storage, no account signup, and no data tracking. We have no access to your financial logs.</p>
+            <p>Yes. <b>Kharcha Meter</b> is built on local-only database architecture. All your transaction records remain stored securely in the app database on your physical device. There is no cloud storage and no account signup. We have no access to your financial logs: expense titles, amounts and categories are never sent anywhere. The app does send anonymous usage statistics (see the next question).</p>
           </div>
         </details>
         
@@ -263,9 +263,9 @@
         <details class="faq-item">
           <summary>What diagnostic data does the app collect?</summary>
           <div class="faq-content">
-            <p>To identify bugs and maintain app reliability, the App uses limited third-party services provided by Google Firebase:</p>
+            <p>To understand how the app is used and to maintain reliability, the App uses limited third-party services:</p>
             <ul>
-              <li><strong>Firebase Analytics:</strong> Tracks anonymous features usage insights (e.g. screen transitions) to improve user flows. No transaction logs or values are ever sent.</li>
+              <li><strong>Amplitude:</strong> Tracks anonymous feature usage (e.g. screens opened, expense added, export used) with a scrambled device identifier and your country. No expense titles, amounts, categories or search text are ever sent.</li>
               <li><strong>Firebase Crashlytics:</strong> Monitors software crashes to report diagnostic details (OS version, device model) to developers for patching.</li>
               <li><strong>Firebase Remote Config:</strong> Handles settings config like triggering mandatory app updates.</li>
             </ul>
